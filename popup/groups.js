@@ -451,7 +451,6 @@ export async function ungroupTabs(groupId) {
 
     await chrome.tabs.ungroup(tabIds);
     
-    invalidateGroupSummary(groupId);
     showStatus(`ungrouped ${tabIds.length} tabs`);
     await loadAllTabs();
     await refreshActiveGroups();
@@ -502,7 +501,6 @@ export async function mergeSelectedGroups() {
     }
 
     const targetGroup = selectedGroups[0];
-    selectedGroups.forEach(g => invalidateGroupSummary(g.id));
     const tabIdsToMove = [];
 
     const windows = await chrome.windows.getAll({ populate: true });
