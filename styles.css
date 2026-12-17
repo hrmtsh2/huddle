@@ -1062,3 +1062,23 @@ html::-webkit-scrollbar-thumb:hover {
 .info-icon:focus::after {
   opacity: 1;
 }
+
+body.side-panel {
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+}
+
+body.side-panel .groups-list,
+body.side-panel #actionsForSelectedTabs {
+  max-height: none;
+  overflow: visible;
+}
+
+body.side-panel .tabs-list {
+  max-height: 45vh;
+}
+
+body.side-panel .content-search-results {
+  max-height: 45vh;
+}

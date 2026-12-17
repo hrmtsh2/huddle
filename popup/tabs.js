@@ -138,7 +138,7 @@ export async function renderTabsList() {
   });
   tabsListContainer.querySelectorAll('.tab-title-clickable').forEach(title => {
     title.addEventListener('click', async (e) => {
-      if (e.ctrlKey || e.metaKey) {
+      if (inPanel || e.ctrlKey || e.metaKey) {
         e.preventDefault();
         e.stopPropagation();
         const tabId = parseInt(title.dataset.tabId);

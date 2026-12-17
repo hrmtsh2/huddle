@@ -7,7 +7,8 @@
     "tabs",
     "tabGroups",
     "scripting",
-    "storage"
+    "storage",
+    "sidePanel"
   ],
   "host_permissions": [
     "<all_urls>"
@@ -37,5 +38,9 @@
       },
       "description": "Add all tabs to a new group"
     }
-  }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "minimum_chrome_version": "116"
 }

@@ -29,3 +29,4 @@ export const contentSearchBtn = document.getElementById('contentSearchBtn');
 export const searchGroupFilter = document.getElementById('searchGroupFilter');
 export const indexStats = document.getElementById('indexStats');
 export const contentSearchResults = document.getElementById('contentSearchResults');
+export const sidePanelButton = document.getElementById("openSidePanel")
