@@ -40,7 +40,7 @@
     }
   },
   "side_panel": {
-    "default_path": "sidepanel.html"
+    "default_path": "popup/sidepanel.html"
   },
   "minimum_chrome_version": "116"
 }

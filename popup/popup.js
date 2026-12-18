@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', init);
 async function init() {
   try {
     if (!chrome.sidePanel){
-      sidePanelButton.style.display = 'none';
+      sidePanelButton?.style.setProperty('display', 'none');
     }
     const currentWindow = await chrome.windows.getCurrent();
     state.currentWindowId = currentWindow.id;
@@ -51,8 +51,7 @@ async function init() {
 
 function setupEventListeners() {
 
-  sidePanelButton.addEventListener('click', openSidePanel);
-
+  sidePanelButton?.addEventListener('click', openSidePanel);
   addAllCurrentWindowBtn.addEventListener('click', addAllCurrentWindowTabsToGroup);
   groupByDomainBtn.addEventListener('click', groupTabsByDomain);
   deduplicateTabsBtn.addEventListener('click', removeDuplicateTabs);

@@ -38,24 +38,6 @@ body {
   text-align: left;
 }
 
-.help-link {
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #b1b8c4;
-  text-decoration: none;
-  padding: 4px 9px;
-  border: 1px solid #3c4d75;
-  border-radius: 2px;
-  transition: all 0.15s ease;
-}
-
-.help-link:hover {
-  background: #b1b8c4;
-  color: #041a3d;
-  border-color: #b1b8c4;
-}
-
 h1 {
   font-family: 'Instrument Serif', Georgia, serif;
   font-size: 28px;
@@ -1081,4 +1063,36 @@ body.side-panel .tabs-list {
 
 body.side-panel .content-search-results {
   max-height: 45vh;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-btn {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b1b8c4;
+  background: transparent;
+  border: 1px solid #3c4d75;
+  border-radius: 2px;
+  padding: 6px 10px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.header-btn:visited {
+  color: #b1b8c4;
+}
+
+.header-btn:hover {
+  background: #b1b8c4;
+  color: #041a3d;
+  border-color: #b1b8c4;
 }
